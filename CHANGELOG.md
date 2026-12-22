@@ -1,5 +1,11 @@
 # Changelog
 
+## [1.0.1] - 2026-12-22
+
+### Fixed
+- Removed accidentally included shell commands and duplicated Python code that prevented the quirk from loading (PR #1 by dhzl84).
+- Verified Python syntax; the original quirk logic is unchanged.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added
